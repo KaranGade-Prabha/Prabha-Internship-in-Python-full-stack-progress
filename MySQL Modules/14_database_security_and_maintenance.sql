@@ -1,0 +1,12 @@
+-- MODULE 14: SECURITY AND MAINTENANCE
+-- Run user commands only on a local server where you have permission.
+-- CREATE USER 'practice_user'@'localhost' IDENTIFIED BY 'ChangeThisPassword!';
+-- GRANT SELECT,INSERT,UPDATE ON internship_practice.* TO 'practice_user'@'localhost';
+-- SHOW GRANTS FOR 'practice_user'@'localhost';
+-- REVOKE UPDATE ON internship_practice.* FROM 'practice_user'@'localhost';
+-- DROP USER 'practice_user'@'localhost';
+-- Use least privilege; store credentials in environment variables.
+-- Prevent SQL injection with parameterized queries and input validation.
+-- Backup from terminal: mysqldump -u root -p internship_practice > backup.sql
+-- Restore to test DB: mysql -u root -p internship_practice_test < backup.sql
+-- Plan migrations and rollback before production schema changes.
